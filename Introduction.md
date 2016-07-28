@@ -12,8 +12,3 @@ The main difference between purchase and subscription is that subscription has s
 * "recurring" subscriptions - Verotel will attempt to rebill the buyer periodically until the subscription is cancelled or terminated. Recurring subscriptions can have a trial period.
 
 This document provides the description of v3 FlexPay Subscription API.
-
-###Setup
-
-* Create a FlexPay website in Control Center > Setup Websites. From the Website detail page you will now have access to several configuration options.
-* Configure the "Postback script" and the "Success page" URLs in FlexPay options page. (SEE POSTBACK SUMMARY AND DATA POSTED TO SUCCESS URL UPON THE FLEXPAY SUBSCRIPTION TRANSACTION (OK DATA)
