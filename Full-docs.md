@@ -1,20 +1,3 @@
-| **Author:**            | Verotel IT Services       |
-|------------------------|---------------------------|
-| **Related documents:** | FlexPay Purchase v3.x API |
-
-Document History
-
-| **No.** | **Description**                                                                             | **Changed by:**     | **Date:**  |
-|---------|---------------------------------------------------------------------------------------------|---------------------|------------|
-| 1.0     | Document created                                                                            | Verotel IT Services | 14/4/2015  |
-| 1.0.1   | Corrections in text                                                                         | Verotel IT Services | 11/5/2015  |
-| 1.0.2   | Added notes on Rebill retry and minimum periods                                             | Verotel IT Services | 06/06/2015 |
-| 1.0.3   | Added information for CardBilling                                                           | Verotel IT Services | 11/06/2015 |
-| 1.1     | Added DDEU payment method                                                                   | Verotel IT Services | 15/10/2015 |
-| 1.1.1   | Added BTC for one-time subscriptions                                                        | Verotel IT Services | 18/01/2016 |
-| 1.2     | Listed Verotel IPs, Testing postbacks, priceAmount and trialAmount description in postbacks | Verotel IT Services | 10/5/2016  |
-| 1.3     | Version updated to 3.2, added backURL                                                       | Verotel IT Services | 17/03/2016 |
-
 Introduction
 ============
 
